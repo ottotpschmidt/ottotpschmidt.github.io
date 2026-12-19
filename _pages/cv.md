@@ -7,9 +7,6 @@ redirect_from:
   - /resume
 ---
 
-{% include base_path %}
-
-
 Education
 ======
 
@@ -35,7 +32,4 @@ Education
 * Sept. 2016 – Sept. 2019: B.Sc. in Mathematical Economics  
   * University of Mannheim, Mannheim, Germany
 
-
-
-
-A full CV as PDF can be found [here]('http://ottotpschmidt.github.io/files/CV_OTPS.pdf').
+[View full CV (PDF)]({{ '/files/CV_OTPS.pdf' | relative_url }})
