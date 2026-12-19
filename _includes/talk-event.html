@@ -1,0 +1,20 @@
+{% assign event = include.talk %}
+{% assign city = event.location | split: ', ' | first %}
+{% assign location = event.location %}
+{% if event.venue contains city %}
+  {% assign location = event.location | split: ', ' | last %}
+{% endif %}
+<p class="talk-event">
+  <span class="talk-type">{{ event.type | escape }}</span>
+  {% if include.archive %}
+    <a class="talk-date" href="{{ event.url | relative_url }}" aria-label="{{ event.date | date: '%-d %B %Y' }} · {{ event.title | escape }}" title="Presentation details">
+      <time datetime="{{ event.date | date: '%F' }}">{{ event.date | date: '%-d %B' }}</time>
+    </a>
+  {% else %}
+    <time datetime="{{ event.date | date: '%F' }}">{{ event.date | date: '%-d %B %Y' }}</time>
+  {% endif %}
+  <span class="talk-venue">
+    {% if event.event_url %}<a href="{{ event.event_url | escape }}">{{ event.venue | escape }}</a>{% else %}{{ event.venue | escape }}{% endif %}{% if location %}, {{ location | escape }}{% endif %}
+  </span>
+</p>
+{% if event.co_speakers %}<p class="talk-speakers">With {{ event.co_speakers | escape }}</p>{% endif %}

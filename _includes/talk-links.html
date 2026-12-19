@@ -1,0 +1,18 @@
+{% assign papers = include.events | map: 'paper_url' | compact | uniq %}
+{% assign code = include.events | map: 'code_url' | compact | uniq %}
+{% capture resources %}
+  {% for url in papers %}<a href="{{ url | escape }}">Paper</a>{% endfor %}
+  {% for event in include.events %}
+    {% if event.abstract_url %}
+      <a href="{{ event.abstract_url | relative_url | escape }}">
+        {%- if include.events.size > 1 -%}{{ event.location | split: ',' | first | escape }} abstract{% else %}Abstract{% endif -%}
+        {%- if event.abstract_url contains '.pdf' %} (PDF){% endif -%}
+      </a>
+    {% endif %}
+    {% if event.slides_url %}<a href="{{ event.slides_url | relative_url | escape }}">Slides</a>{% endif %}
+    {% if event.poster_url %}<a href="{{ event.poster_url | relative_url | escape }}">Poster</a>{% endif %}
+  {% endfor %}
+  {% for url in code %}<a href="{{ url | escape }}">Code</a>{% endfor %}
+{% endcapture %}
+{% assign resources = resources | strip %}
+{% unless resources == empty %}<div class="talk-links">{{ resources }}</div>{% endunless %}

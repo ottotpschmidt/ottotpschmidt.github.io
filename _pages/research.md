@@ -1,26 +1,38 @@
 ---
 layout: archive
-title: "Research directions"
+title: "Research agenda"
 permalink: /research/
 author_profile: true
 ---
 
-{% include base_path %}
+<div class="research-agenda" markdown="1">
 
-I am currently following these research directions.
+I work at the intersection of algebraic geometry and quantum many-body physics. I study how the geometry of tensor networks determines which quantum states they can represent and how efficiently we can compute ground states and excitations.
 
-## Ideals of tree tensor network varieties
+## Algebraic geometry of tensor networks
 
-In a recent project I am trying to understand how the use of spaced tress as in this [paper](https://arxiv.org/abs/0712.3230) by Draisma and Kuttler allows to determine the ideal for tree tensor networks. Joint work with Serkan Hosten, Dmirty Skurt and Niharika Paul.
+*What can the graph of a tensor network tell us about the equations and degree of its variety?*
 
-## Degree of tensor train varieties via integral geometry
+Andrea Rosana and I used integral geometry to derive a combinatorial formula for the degree of tensor train varieties and implemented it in Julia. In joint work with Serkan Hoşten, Niharika Chakrabarty Paul and Dmitry Skurt, I proved that minors of matrix flattenings generate the prime ideals of tree tensor network varieties. I am interested in how far these results extend to networks with cycles.
 
-Tensor networks are widely used in many-body quantum physics. However, only a few algebraic properties of their corresponding parametrization are known. In this project we derive a formula, or rather algorithmic computation, for the degree of tensor train varieties. Joint work with Andrea Rosana.
+[Degree of tensor train varieties](https://arxiv.org/abs/2606.11847) · [Equations of tree tensor network varieties](https://arxiv.org/abs/2608.19071) · [TTVarietyDegree.jl](https://github.com/OTPS3141/TTVarietyDegree.jl)
+{: .research-links}
 
-## Geometry of excited states via linearised tangent method of TT
+## Geometry of quantum excitations
 
-Using an algebro-geometric tangent-space formulation of matrix product states (MPS) one can probe excitation spectra in strongly correlated lattice systems. Starting from the Gutzwiller mean-field description, we derive a correlated generalization that incorporates quantum fluctuations within the MPS manifold. Excitations appear as tangent vectors to the variational manifold, providing a unified geometric picture of collective modes and their dispersion. Our finite-size, open-boundary implementation for the Bose–Hubbard model extends previous approaches restricted to infinite, translation-invariant systems. The geometric structure of the MPS space is further analyzed through its interpretation as a projective variety, linking tensor-network methods to concepts from algebraic geometry and clarifying the role of gauge redundancies in variational wave-function representations. Joint work with Iacopo Carusotto.
+*Which excitations can we capture by varying a matrix product state (MPS) infinitesimally?*
 
-## Homotopy hypersurface region for continuation of ground states on varieties
+Iacopo Carusotto and I developed a tangent-space method for computing excitation spectra in finite, non-uniform quantum chains. We tested it on the Bose–Hubbard model. Using a technique we call *rank tomography*, we can read off the dimension of each particle-number sector of the tangent space from the Schmidt ranks of the reference state. I want to understand which low-energy excitations we miss when those dimensions are too small.
 
-Homotopy continuation between two Hamiltonians allows to follow solution of an initial Hamiltonina H0 to a final Hamiltonian H1. However, such a continuation is not always possible. To determine when a continuation of the ground state solution is possible, two discriminants can be determined symbolically or numerically using pseudo-witness sets. Joint work with Oskar Henriksson.
+[Excitation spectra and rank tomography of finite MPS tangent spaces](https://arxiv.org/abs/2607.05269)
+{: .research-links}
+
+## Numerical algebraic geometry for quantum many-body systems
+
+*When can we follow a variational ground state as the Hamiltonian changes?*
+
+With Oskar Henriksson, I use homotopy continuation to track a known ground state from one Hamiltonian to another. To identify where this procedure can fail, we study two discriminants of the variational energy landscape. We compute them symbolically or use pseudo-witness sets to study them numerically.
+
+From March to June 2027, I will be a Visiting Graduate Fellow at UCLA’s Institute for Pure and Applied Mathematics (IPAM) for the programme [Numerical Algebraic Geometry and Correlated Electrons](https://www.ipam.ucla.edu/programs/long-programs/numerical-algebraic-geometry-and-correlated-electrons-generalized-grassmannians-response-functions-and-excited-states/).
+
+</div>
