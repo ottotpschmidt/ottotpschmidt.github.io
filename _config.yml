@@ -23,7 +23,7 @@ repository               : "ottotpschmidt/ottotpschmidt.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "OTPS_TENORS.jpg"
+  avatar           : "IMG_8252.jpg"
   name             : *name
   pronouns         : # example: "she/her"  
   bio              : "Mathematical physicist working at the intersection of algebraic geometry and quantum many-body physics."
