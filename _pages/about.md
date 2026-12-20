@@ -1,20 +1,28 @@
 ---
 permalink: /
-title: "Welcome to my personal website!"
+title: "Hey, I'm Otto!"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
+<div class="about-page" markdown="1">
 
-<!-- <span style="color:red">UNDER CONSTRUCTION</span>. -->
+I'm a mathematical physicist interested in the interplay between **algebraic geometry and quantum many-body physics**. I'm pursuing a joint PhD in Mathematics and Physics as a Marie Skłodowska-Curie Doctoral Fellow in the [TENORS network](https://tenors-network.eu/dc-10-geometry-of-tensor-network-varieties-for-quantum-condensed-matter-physics/). My research takes me between the Max Planck Institute for Mathematics in the Sciences in Leipzig, the University of Trento and Quandela in France.
 
-Hey, my name is **Otto**, and I am a mathematical physicist working on theoretic aspects of quantum condensed matter physics. I am doing a PhD in Mathematics and Physics in the frame of the [Marie Skłodowska-Curie PhD Fellowship TENORS](https://tenors-network.eu/dc-10-geometry-of-tensor-network-varieties-for-quantum-condensed-matter-physics/). I apply methods from algebraic geometry to problems in quantum many-body physics.
+One of the things I enjoy about working between mathematics and physics is finding the same object in two seemingly different problems. What a mathematician calls a [*tensor train*](https://arxiv.org/abs/2606.11847), a physicist might call a [*matrix product state*](https://arxiv.org/abs/2607.05269) with open boundary conditions.
 
-A central object of my research are **tensor networks** in various forms. These networks are powerful tools for gaining both numerical and conceptual insights into complex quantum systems and have become increasingly popular in recent years. Mathematically, tensor networks can be viewed as **rational maps** from a parameter space to an embedding space. Since these maps are polynomial, they define irreducible varieties in the embedding space cut out by the Zariski closure of the image. That is nice since it allows to look at physical system in a algebraic way.   
+I'm fascinated by what the geometry of these objects can tell us about the physics they describe. Which quantum states can we represent efficiently? Which excitations can we capture? And what can algebraic geometry teach us about the limitations of our numerical methods?
 
-Studying tensor networks through this **algebro-geometric lens** raises the level of abstraction and can lead to new insights into how these networks represent physical systems. What can we understand about the physical state by looking at geometric properties like the degree of dimension of the variety?
+You can read more about my [research]({{ '/research/' | relative_url }}) and [publications]({{ '/publications/' | relative_url }}).
 
-Although I do no longer work in this area, I really love experimental quantum optics, atomic physics and experimental quantum physics in general. To me this is hardcore experimental work and results in the most interesting applications. Be it neutral atom tweezer arrays, Rubidium vapor quantum memories or fancy stuff with quasiparitcles like polaritons. Best best way to stay updated about this is [Quanta](https://www.quantamagazine.org/) or [Phys.org](https://phys.org/)
+## News
 
+{% include home-news.html %}
+
+## Beyond mathematics
+
+Before my PhD, I studied Quantum Engineering at ETH Zürich and worked on optical quantum memories at Imperial College London. Although my research has become increasingly theoretical, I still have a soft spot for experimental quantum optics, particularly neutral atom tweezer arrays, rubidium vapour quantum memories and polaritons.
+
+</div>

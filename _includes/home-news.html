@@ -1,0 +1,25 @@
+{% assign latest_talk = site.talks | sort: 'date' | reverse | slice: 0, 1 %}
+{% assign updates = site.publications | concat: latest_talk %}
+{% if site.data.announcements %}
+  {% assign updates = updates | concat: site.data.announcements %}
+{% endif %}
+{% assign updates = updates | sort: 'date' | reverse %}
+
+<ul class="home-news">
+  {% for item in updates limit:4 %}
+    <li>
+      <time datetime="{{ item.date | date: '%Y-%m' }}">{{ item.date | date: '%B %Y' }}</time>
+      <span>
+        {% if item.date > site.time %}Upcoming · {% endif %}
+        {% case item.collection %}
+          {% when 'talks' %}
+            {{ item.type | escape }} · <a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a>, {{ item.location | split: ',' | first | escape }}
+          {% when 'publications' %}
+            {% if item.category == 'preprints' %}Preprint{% else %}Publication{% endif %} · <a href="{{ item.paperurl | default: item.url | relative_url | escape }}">{{ item.title | escape }}</a>
+          {% else %}
+            <a href="{{ item.url | relative_url | escape }}">{{ item.title | escape }}</a>
+        {% endcase %}
+      </span>
+    </li>
+  {% endfor %}
+</ul>
