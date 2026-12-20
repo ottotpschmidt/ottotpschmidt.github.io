@@ -6,7 +6,7 @@
 {% assign updates = updates | sort: 'date' | reverse %}
 
 <ul class="home-news">
-  {% for item in updates limit:4 %}
+  {% for item in updates limit:5 %}
     <li>
       <time datetime="{{ item.date | date: '%Y-%m' }}">{{ item.date | date: '%B %Y' }}</time>
       <span>
