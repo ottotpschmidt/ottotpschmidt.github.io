@@ -23,6 +23,6 @@ You can read more about my [research]({{ '/research/' | relative_url }}) and [pu
 
 ## Beyond mathematics
 
-Before my PhD, I studied Quantum Engineering at ETH Zürich and worked on optical quantum memories at Imperial College London. Although my research has become increasingly theoretical, I still have a soft spot for experimental quantum optics, particularly neutral atom tweezer arrays, rubidium vapour quantum memories and polaritons.
+Before my PhD, I studied Physics and Quantum Engineering at ETH Zürich and worked on optical quantum memories at Imperial College London. Although my research has become increasingly theoretical, I still have a soft spot for experimental quantum optics, particularly neutral atom tweezer arrays, rubidium vapour quantum memories and excitons/polaritons.
 
 </div>
